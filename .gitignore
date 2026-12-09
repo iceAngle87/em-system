@@ -1,0 +1,7 @@
+_runtime/
+data/
+backup/
+*.db
+*.db-wal
+*.db-shm
+*.log
