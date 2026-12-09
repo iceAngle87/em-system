@@ -1,0 +1,90 @@
+@page{size:A4 portrait;margin:14mm 12mm}
+*{box-sizing:border-box}
+body{margin:0;background:#e9edf1;font-family:"Microsoft YaHei","Noto Sans CJK SC",-apple-system,sans-serif;
+  font-size:11.5px;color:#1c232e;line-height:1.5}
+.no-print.bar{
+  background:#0e1a26;color:#cbd5e1;padding:9px 16px;display:flex;align-items:center;gap:14px;font-size:12px;
+  position:sticky;top:0;z-index:9;
+}
+.no-print.bar button{
+  background:#0f766e;color:#fff;border:none;border-radius:5px;padding:6px 16px;font:inherit;cursor:pointer;
+}
+.no-print.bar a{color:#cbd5e1;margin-left:auto;text-decoration:none;font-size:12px}
+.sheet{
+  width:186mm;min-height:265mm;margin:14px auto;background:#fff;padding:12mm 12mm 10mm;
+  box-shadow:0 4px 22px rgba(0,0,0,.16);
+}
+.p-head{border-bottom:2px solid #12456b;padding-bottom:8px;margin-bottom:10px}
+.p-co{font-size:13px;letter-spacing:1px;color:#344054}
+.p-title{font-size:20px;font-weight:700;letter-spacing:6px;text-align:center;margin:8px 0 10px}
+.p-meta{width:100%;border-collapse:collapse;font-size:11px;table-layout:fixed}
+.p-meta td{padding:3px 4px;color:#1c232e;vertical-align:top;word-break:break-all}
+.p-meta td b{color:#667085;font-weight:400;display:inline-block;min-width:52px}
+.p-tbl{width:100%;border-collapse:collapse;font-size:11px;margin-bottom:10px;table-layout:fixed}
+.p-tbl th,.p-tbl td{border:1px solid #b8c0ca;padding:5px 6px;vertical-align:middle}
+.p-tbl thead th{background:#eef2f6;font-weight:600;font-size:10.5px;text-align:center}
+.p-tbl.doc8 th:nth-child(1){width:9mm}
+.p-tbl.doc8 th:nth-child(2){width:21mm}
+.p-tbl.doc8 th:nth-child(3){width:auto}
+.p-tbl.doc8 th:nth-child(4){width:11mm}
+.p-tbl.doc8 th:nth-child(5){width:15mm}
+.p-tbl.doc8 th:nth-child(6){width:17mm}
+.p-tbl.doc8 th:nth-child(7){width:20mm}
+.p-tbl.doc8 th:nth-child(8){width:22mm}
+.p-tbl td.num,.p-tbl th.num{text-align:right;font-variant-numeric:tabular-nums}
+.p-tbl td.center{text-align:center;color:#667085}
+.p-tbl tfoot td{background:#f7f9fb;font-weight:600}
+.p-tbl .strong td{font-weight:600;background:#f7f9fb}
+/* 成本明细表：11 列，字号与内边距收紧，保证报价来源一栏能放下 */
+.p-tbl.cost-detail{font-size:8.5px}
+.p-tbl.cost-detail th,.p-tbl.cost-detail td{padding:3px 2px}
+.p-tbl.cost-detail thead th{font-size:8.5px}
+.p-tbl.cost-detail td.num{white-space:nowrap}
+.p-tbl .upper{font-weight:400;color:#344054;font-size:10.5px;text-align:left}
+.p-h3{font-size:12px;margin:12px 0 6px;padding-left:6px;border-left:3px solid #0f766e}
+.p-note{margin:8px 0;padding:7px 9px;background:#f8fafc;border:1px solid #e3e6ea;font-size:10.5px;color:#344054;line-height:1.7}
+.p-terms{margin:8px 0;font-size:10.5px;color:#344054;line-height:1.8}
+.p-sign{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px;font-size:11px}
+.p-sign>div{white-space:nowrap}
+.p-sign .line{display:inline-block;width:62%;border-bottom:1px solid #98a2b3;height:14px;margin-left:2px}
+.p-foot{margin-top:18px;padding-top:6px;border-top:1px dashed #d0d5dd;font-size:9.5px;color:#98a2b3;display:flex;justify-content:space-between}
+/* A4 三等分单据：单张 210 × 99 mm（打印时按 @page 尺寸走纸） */
+.slips{margin:10px auto}
+.slip{
+  width:202mm;height:93mm;margin:10px auto;background:#fff;padding:4mm 5mm;
+  box-shadow:0 4px 18px rgba(0,0,0,.16);display:flex;flex-direction:column;overflow:hidden;
+}
+.s-head{display:flex;align-items:flex-end;gap:8px;border-bottom:1.5px solid #12456b;padding-bottom:2px;margin-bottom:3px}
+.s-co{font-size:8.5px;color:#475467;white-space:nowrap;max-width:60mm;overflow:hidden}
+.s-title{flex:1;text-align:center;font-size:14px;font-weight:700;letter-spacing:4px;color:#12456b}
+.s-no{font-size:8.5px;color:#475467;white-space:nowrap}
+.s-meta{display:flex;flex-wrap:wrap;gap:0 8px;font-size:8.5px;color:#1c232e;line-height:1.5;margin-bottom:2px}
+.s-meta span{white-space:nowrap}
+.s-meta i{font-style:normal;color:#667085;margin-right:2px}
+.slip .p-tbl{font-size:8px;margin:0 0 2px}
+.slip .p-tbl th,.slip .p-tbl td{padding:1.5px 3px;line-height:1.25}
+.slip .p-tbl thead th{font-size:7.5px}
+.slip .p-tbl.doc8 th:nth-child(1){width:8mm}
+.slip .p-tbl.doc8 th:nth-child(2){width:20mm}
+.slip .p-tbl.doc8 th:nth-child(4){width:10mm}
+.slip .p-tbl.doc8 th:nth-child(5){width:14mm}
+.slip .p-tbl.doc8 th:nth-child(6){width:16mm}
+.slip .p-tbl.doc8 th:nth-child(7){width:19mm}
+.slip .p-tbl.doc8 th:nth-child(8){width:22mm}
+.s-sum{display:flex;align-items:baseline;gap:6px;font-size:9px;margin:0 0 1px}
+.s-sum span{color:#667085}
+.s-sum b{font-size:10px}
+.s-sum em{font-style:normal;font-size:8px;color:#475467}
+.s-foot{display:flex;flex-wrap:wrap;gap:0 12px;font-size:8px;color:#344054;margin-top:auto}
+.s-foot i{font-style:normal;color:#667085;margin-right:2px}
+.s-note{font-size:7.5px;color:#667085;line-height:1.4;margin-top:1px}
+.s-print{font-size:7px;color:#98a2b3;border-top:1px dashed #d0d5dd;padding-top:1px;margin-top:2px}
+@media print{
+  body{background:#fff}
+  .no-print{display:none!important}
+  .sheet{width:auto;min-height:0;margin:0;box-shadow:none;padding:0}
+  .p-tbl tr{page-break-inside:avoid}
+  .slips{margin:0}
+  .slip{width:auto;height:92mm;margin:0;padding:0;box-shadow:none;page-break-after:always}
+  .slip:last-child{page-break-after:auto}
+}
